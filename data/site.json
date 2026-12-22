@@ -1,18 +1,18 @@
 {
-  "discord": "",
+  "discord": "https://discord.gg/YAF4BJTBdM",
   "social": {
-    "youtube": "",
-    "discord": "",
-    "instagram": ""
+    "youtube": "https://www.youtube.com/@hollowstudioo",
+    "tiktok": "https://www.tiktok.com/@hollow.studio1",
+    "instagram": "https://www.instagram.com/hollow.studio.1"
   },
   "schedule": {
     "title": {
-      "sr": "Novo izdanje stiže svake subote u 18:00.",
-      "hr": "Novo izdanje stiže svake subote u 18:00."
+      "sr": "Novo izdanje stiže uskoro.",
+      "hr": "Novo izdanje stiže uskoro."
     },
     "note": {
-      "sr": "Poslednja tri izdanja ostaju skrivena do sledećeg ažuriranja na Discordu.",
-      "hr": "Posljednja tri izdanja ostaju skrivena do sljedećeg ažuriranja na Discordu."
+      "sr": "Nova izdanja se objavljuju istog dana kada se završi uređivanje.",
+      "hr": "Nova isdanja obavljuju se istog dana kada je uređivanje završeno."
     }
   },
   "team": [
@@ -58,78 +58,17 @@
     {
       "tag": "STUDIO",
       "title": {
-        "sr": "Novi Hollow Studio",
-        "hr": "Novi Hollow Studio"
+        "sr": "HOLLOW STUDIO WEBSITE!!!",
+        "hr": "HOLLOW STUDIO WEBSITE!!!"
       },
       "text": {
-        "sr": "Novi izgled i meni: mange, sinhronizacije i titlovi na jednom mestu.",
-        "hr": "Novi izgled i izbornik: mange, sinkronizacije i titlovi na jednom mjestu."
+        "sr": "Upravo tako, napravili smo veb-sajt! Na njemu možete gledati naše video-snimke, pratiti titlove i čitati mange, sve na jednom mestu.",
+        "hr": "Upravo tako, izradili smo web stranicu! Na njoj možete gledati naše videozapise, pratiti ih uz titlove i čitati mange, sve na jednom mjestu."
       },
-      "date": "20.12.2026",
+      "date": "23.12.2026",
       "art": "star",
       "go": [
         "about"
-      ]
-    },
-    {
-      "tag": "MANGA",
-      "title": {
-        "sr": "Nova manga: Noćni meridijan",
-        "hr": "Nova manga: Noćni meridijan"
-      },
-      "text": {
-        "sr": "Kartograf crta mapu grada koji se svake noći pomera. Prva izdanja su online.",
-        "hr": "Kartograf crta mapu grada koji se svake noći pomiče. Prva izdanja su online."
-      },
-      "date": "18.12.2026",
-      "art": "globe",
-      "go": [
-        "detail",
-        {
-          "id": "meridijan"
-        }
-      ]
-    },
-    {
-      "tag": "SINH",
-      "title": {
-        "sr": "Šuplja kruna — Ep. 03",
-        "hr": "Šuplja kruna — Ep. 03"
-      },
-      "text": {
-        "sr": "Nova epizoda sada ima srpsku i hrvatsku sinhronizaciju.",
-        "hr": "Nova epizoda sada ima srpsku i hrvatsku sinkronizaciju."
-      },
-      "date": "15.12.2026",
-      "art": "cloud",
-      "go": [
-        "play",
-        {
-          "type": "s",
-          "id": "suplja",
-          "ep": 3
-        }
-      ]
-    },
-    {
-      "tag": "TITL",
-      "title": {
-        "sr": "Novi titlovi: Dvanaesta noć",
-        "hr": "Novi titlovi: Dvanaesta noć"
-      },
-      "text": {
-        "sr": "Prva epizoda je stigla sa SR i HR titlovima.",
-        "hr": "Prva epizoda je stigla sa SR i HR titlovima."
-      },
-      "date": "12.12.2026",
-      "art": "orbit",
-      "go": [
-        "play",
-        {
-          "type": "t",
-          "id": "dvanaesta",
-          "ep": 1
-        }
       ]
     },
     {
@@ -139,14 +78,16 @@
         "hr": "Tražimo glasovne glumce!"
       },
       "text": {
-        "sr": "Discord je otvoren za prijave: glumci, prevodioci i montažeri.",
-        "hr": "Discord je otvoren za prijave: glumci, prevoditelji i monteri."
+        "sr": "Imamo Discord server, na kojem se VI mozete prijaviti da ulogu glasovni glumac! Pridruži se našem Discord serveru!",
+        "hr": "Imamo Discord server, na kojem se TI možeš prijaviti za ulogu glasovnog glumca! Pridruži se našem Discord serveru!"
       },
-      "date": "10.12.2026",
-      "art": "gear",
+      "date": "23.12.2026",
+      "art": "globe",
       "go": [
-        "modal",
-        "apply"
+        "detail",
+        {
+          "id": "meridijan"
+        }
       ]
     }
   ]
