@@ -1,0 +1,337 @@
+[
+  {
+    "id": "suplja",
+    "title": {
+      "sr": "Šuplja kruna",
+      "hr": "Šuplja kruna"
+    },
+    "genres": [
+      "Mračna fantazija",
+      "Seinen"
+    ],
+    "status": "air",
+    "langs": [
+      "sr",
+      "hr"
+    ],
+    "year": 2026,
+    "art": "star",
+    "scene": "fig",
+    "desc": {
+      "sr": "Izgnani vitez nosi krunu bez kralja, a svaka noć u kojoj mesec raste budi stvari ispod zemlje.",
+      "hr": "Prognani vitez nosi krunu bez kralja, a svaka noć u kojoj mjesec raste budi stvari ispod zemlje."
+    },
+    "episodes": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "duration": "24:10"
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "duration": "21:12"
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "duration": "23:40"
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "duration": "22:05"
+      }
+    ]
+  },
+  {
+    "id": "meridijan",
+    "title": {
+      "sr": "Noćni meridijan",
+      "hr": "Noćni meridijan"
+    },
+    "genres": [
+      "Misterija"
+    ],
+    "status": "done",
+    "langs": [
+      "sr"
+    ],
+    "year": 2025,
+    "art": "globe",
+    "scene": "city",
+    "desc": {
+      "sr": "Kartograf crta mapu grada koji se svake noći pomera za jedan meridijan.",
+      "hr": "Kartograf crta mapu grada koji se svake noći pomiče za jedan meridijan."
+    },
+    "episodes": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "duration": "24:10"
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "duration": "21:12"
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "duration": "23:40"
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "duration": "22:05"
+      }
+    ]
+  },
+  {
+    "id": "orbita",
+    "title": {
+      "sr": "Tiha orbita",
+      "hr": "Tiha orbita"
+    },
+    "genres": [
+      "Seinen"
+    ],
+    "status": "done",
+    "langs": [
+      "sr",
+      "hr"
+    ],
+    "year": 2026,
+    "art": "orbit",
+    "scene": "lunar",
+    "desc": {
+      "sr": "Posada stanice prestaje da čuje radio, a Mesec je sve bliži.",
+      "hr": "Posada stanice prestaje čuti radio, a Mjesec je sve bliži."
+    },
+    "episodes": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "duration": "24:10"
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "duration": "21:12"
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "duration": "23:40"
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "duration": "22:05"
+      }
+    ]
+  },
+  {
+    "id": "klatno",
+    "title": {
+      "sr": "Crno klatno",
+      "hr": "Crno klatno"
+    },
+    "genres": [
+      "Horor"
+    ],
+    "status": "air",
+    "langs": [
+      "hr"
+    ],
+    "year": 2026,
+    "art": "pend",
+    "scene": "roof",
+    "desc": {
+      "sr": "Sat u tornju staje tačno kad neko u gradu umre.",
+      "hr": "Sat u tornju staje točno kad netko u gradu umre."
+    },
+    "episodes": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "duration": "24:10"
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "duration": "21:12"
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "duration": "23:40"
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "duration": "22:05"
+      }
+    ]
+  },
+  {
+    "id": "cuvar",
+    "title": {
+      "sr": "Poslednji čuvar",
+      "hr": "Posljednji čuvar"
+    },
+    "genres": [
+      "Mračna fantazija"
+    ],
+    "status": "air",
+    "langs": [
+      "sr",
+      "hr"
+    ],
+    "year": 2026,
+    "art": "tower",
+    "scene": "orbit",
+    "desc": {
+      "sr": "Čuvar svetionika u selu bez mora pali fenjer svake noći.",
+      "hr": "Čuvar svjetionika u selu bez mora pali fenjer svake noći."
+    },
+    "episodes": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "duration": "24:10"
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "duration": "21:12"
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "duration": "23:40"
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "duration": "22:05"
+      }
+    ]
+  },
+  {
+    "id": "gavran",
+    "title": {
+      "sr": "Gavranov psalm",
+      "hr": "Gavranov psalam"
+    },
+    "genres": [
+      "Seinen",
+      "Mračna fantazija"
+    ],
+    "status": "done",
+    "langs": [
+      "sr"
+    ],
+    "year": 2025,
+    "art": "gear",
+    "scene": "forest",
+    "desc": {
+      "sr": "Grobar koji razume govor ptica otkriva da gavranovi pevaju imena mrtvih pre nego što umru.",
+      "hr": "Grobar koji razumije govor ptica otkriva da gavranovi pjevaju imena mrtvih prije nego što umru."
+    },
+    "episodes": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "duration": "24:10"
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "duration": "21:12"
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "duration": "23:40"
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "duration": "22:05"
+      }
+    ]
+  }
+]

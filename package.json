@@ -1,0 +1,2 @@
+{"name":"hollow-studio-site","private":true,"scripts":{"build":"npm run build:js && npm run build:css","build:js":"esbuild src/App.jsx --bundle --minify --format=iife --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --outfile=assets/app.js","build:css":"tailwindcss -c tailwind.config.js -i src/in.css -o assets/app.css --minify"},
+"dependencies":{"react":"18.3.1","react-dom":"18.3.1","lucide-react":"*"},"devDependencies":{"esbuild":"*","tailwindcss":"3.4.17"}}

@@ -1,0 +1,841 @@
+[
+  {
+    "id": "suplja",
+    "title": {
+      "sr": "Šuplja kruna",
+      "hr": "Šuplja kruna"
+    },
+    "author": "Kuroda Haru",
+    "genres": [
+      "Mračna fantazija",
+      "Seinen"
+    ],
+    "status": "on",
+    "langs": [
+      "sr",
+      "hr"
+    ],
+    "year": 2026,
+    "art": "star",
+    "desc": {
+      "sr": "Izgnani vitez nosi krunu bez kralja, a svaka noć u kojoj mesec raste budi stvari ispod zemlje.",
+      "hr": "Prognani vitez nosi krunu bez kralja, a svaka noć u kojoj mjesec raste budi stvari ispod zemlje."
+    },
+    "chapters": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-01-03",
+        "pages": 6
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-01-10",
+        "pages": 6
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-01-17",
+        "pages": 6
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-01-24",
+        "pages": 6
+      },
+      {
+        "n": 5,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-01-31",
+        "pages": 6
+      },
+      {
+        "n": 6,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-02-07",
+        "pages": 6
+      },
+      {
+        "n": 7,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-02-14",
+        "pages": 6
+      },
+      {
+        "n": 8,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-02-21",
+        "pages": 6
+      },
+      {
+        "n": 9,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-02-28",
+        "pages": 6
+      },
+      {
+        "n": 10,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-03-07",
+        "pages": 6
+      },
+      {
+        "n": 11,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-03-14",
+        "pages": 6
+      },
+      {
+        "n": 12,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-03-21",
+        "pages": 6
+      }
+    ]
+  },
+  {
+    "id": "gavran",
+    "title": {
+      "sr": "Gavranov psalm",
+      "hr": "Gavranov psalam"
+    },
+    "author": "Tanaka Ibuki",
+    "genres": [
+      "Seinen",
+      "Mračna fantazija"
+    ],
+    "status": "on",
+    "langs": [
+      "sr"
+    ],
+    "year": 2026,
+    "art": "gear",
+    "desc": {
+      "sr": "Grobar koji razume govor ptica otkriva da gavranovi pevaju imena mrtvih pre nego što umru.",
+      "hr": "Grobar koji razumije govor ptica otkriva da gavranovi pjevaju imena mrtvih prije nego što umru."
+    },
+    "chapters": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-01-03",
+        "pages": 6
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-01-10",
+        "pages": 6
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-01-17",
+        "pages": 6
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-01-24",
+        "pages": 6
+      },
+      {
+        "n": 5,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-01-31",
+        "pages": 6
+      }
+    ]
+  },
+  {
+    "id": "soba",
+    "title": {
+      "sr": "Soba bez odjeka",
+      "hr": "Soba bez odjeka"
+    },
+    "author": "Aoki Renji",
+    "genres": [
+      "Horor",
+      "Seinen"
+    ],
+    "status": "on",
+    "langs": [
+      "hr"
+    ],
+    "year": 2026,
+    "art": "cloud",
+    "desc": {
+      "sr": "U staroj zgradi postoji soba u kojoj se ne čuje ništa, čak ni sopstveni glas.",
+      "hr": "U staroj zgradi postoji soba u kojoj se ne čuje ništa, čak ni vlastiti glas."
+    },
+    "chapters": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-01-03",
+        "pages": 6
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-01-10",
+        "pages": 6
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-01-17",
+        "pages": 6
+      }
+    ]
+  },
+  {
+    "id": "meridijan",
+    "title": {
+      "sr": "Noćni meridijan",
+      "hr": "Noćni meridijan"
+    },
+    "author": "Hayashi Mio",
+    "genres": [
+      "Misterija"
+    ],
+    "status": "done",
+    "langs": [
+      "sr",
+      "hr"
+    ],
+    "year": 2026,
+    "art": "globe",
+    "desc": {
+      "sr": "Kartograf crta mapu grada koji se svake noći pomera za jedan meridijan.",
+      "hr": "Kartograf crta mapu grada koji se svake noći pomiče za jedan meridijan."
+    },
+    "chapters": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-01-03",
+        "pages": 6
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-01-10",
+        "pages": 6
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-01-17",
+        "pages": 6
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-01-24",
+        "pages": 6
+      },
+      {
+        "n": 5,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-01-31",
+        "pages": 6
+      },
+      {
+        "n": 6,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-02-07",
+        "pages": 6
+      },
+      {
+        "n": 7,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-02-14",
+        "pages": 6
+      },
+      {
+        "n": 8,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-02-21",
+        "pages": 6
+      },
+      {
+        "n": 9,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-02-28",
+        "pages": 6
+      },
+      {
+        "n": 10,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-03-07",
+        "pages": 6
+      },
+      {
+        "n": 11,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-03-14",
+        "pages": 6
+      },
+      {
+        "n": 12,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-03-21",
+        "pages": 6
+      }
+    ]
+  },
+  {
+    "id": "orbita",
+    "title": {
+      "sr": "Tiha orbita",
+      "hr": "Tiha orbita"
+    },
+    "author": "Mori Satsuki",
+    "genres": [
+      "Seinen"
+    ],
+    "status": "on",
+    "langs": [
+      "sr"
+    ],
+    "year": 2026,
+    "art": "orbit",
+    "desc": {
+      "sr": "Posada stanice prestaje da čuje radio, a Mesec je sve bliži.",
+      "hr": "Posada stanice prestaje čuti radio, a Mjesec je sve bliži."
+    },
+    "chapters": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-01-03",
+        "pages": 6
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-01-10",
+        "pages": 6
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-01-17",
+        "pages": 6
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-01-24",
+        "pages": 6
+      },
+      {
+        "n": 5,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-01-31",
+        "pages": 6
+      },
+      {
+        "n": 6,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-02-07",
+        "pages": 6
+      },
+      {
+        "n": 7,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-02-14",
+        "pages": 6
+      },
+      {
+        "n": 8,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-02-21",
+        "pages": 6
+      },
+      {
+        "n": 9,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-02-28",
+        "pages": 6
+      }
+    ]
+  },
+  {
+    "id": "pepeo",
+    "title": {
+      "sr": "Pepeo i so",
+      "hr": "Pepeo i sol"
+    },
+    "author": "Hayashi Mio",
+    "genres": [
+      "Akcija"
+    ],
+    "status": "done",
+    "langs": [
+      "sr",
+      "hr"
+    ],
+    "year": 2026,
+    "art": "ash",
+    "desc": {
+      "sr": "Lovkinja na vukodlake prati trag soli kroz grad koji gori.",
+      "hr": "Lovkinja na vukodlake prati trag soli kroz grad koji gori."
+    },
+    "chapters": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-01-03",
+        "pages": 6
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-01-10",
+        "pages": 6
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-01-17",
+        "pages": 6
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-01-24",
+        "pages": 6
+      },
+      {
+        "n": 5,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-01-31",
+        "pages": 6
+      },
+      {
+        "n": 6,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-02-07",
+        "pages": 6
+      },
+      {
+        "n": 7,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-02-14",
+        "pages": 6
+      },
+      {
+        "n": 8,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-02-21",
+        "pages": 6
+      },
+      {
+        "n": 9,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-02-28",
+        "pages": 6
+      },
+      {
+        "n": 10,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-03-07",
+        "pages": 6
+      },
+      {
+        "n": 11,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-03-14",
+        "pages": 6
+      },
+      {
+        "n": 12,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-03-21",
+        "pages": 6
+      }
+    ]
+  },
+  {
+    "id": "klatno",
+    "title": {
+      "sr": "Crno klatno",
+      "hr": "Crno klatno"
+    },
+    "author": "Aoki Renji",
+    "genres": [
+      "Horor"
+    ],
+    "status": "on",
+    "langs": [
+      "hr"
+    ],
+    "year": 2026,
+    "art": "pend",
+    "desc": {
+      "sr": "Sat u tornju staje tačno kad neko u gradu umre.",
+      "hr": "Sat u tornju staje točno kad netko u gradu umre."
+    },
+    "chapters": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-01-03",
+        "pages": 6
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-01-10",
+        "pages": 6
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-01-17",
+        "pages": 6
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-01-24",
+        "pages": 6
+      },
+      {
+        "n": 5,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-01-31",
+        "pages": 6
+      },
+      {
+        "n": 6,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-02-07",
+        "pages": 6
+      },
+      {
+        "n": 7,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-02-14",
+        "pages": 6
+      }
+    ]
+  },
+  {
+    "id": "cuvar",
+    "title": {
+      "sr": "Poslednji čuvar",
+      "hr": "Posljednji čuvar"
+    },
+    "author": "Kuroda Haru",
+    "genres": [
+      "Mračna fantazija"
+    ],
+    "status": "done",
+    "langs": [
+      "sr",
+      "hr"
+    ],
+    "year": 2026,
+    "art": "tower",
+    "desc": {
+      "sr": "Čuvar svetionika u selu bez mora pali fenjer svake noći.",
+      "hr": "Čuvar svjetionika u selu bez mora pali fenjer svake noći."
+    },
+    "chapters": [
+      {
+        "n": 1,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-01-03",
+        "pages": 6
+      },
+      {
+        "n": 2,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-01-10",
+        "pages": 6
+      },
+      {
+        "n": 3,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-01-17",
+        "pages": 6
+      },
+      {
+        "n": 4,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-01-24",
+        "pages": 6
+      },
+      {
+        "n": 5,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-01-31",
+        "pages": 6
+      },
+      {
+        "n": 6,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-02-07",
+        "pages": 6
+      },
+      {
+        "n": 7,
+        "title": {
+          "sr": "Prvi mrak",
+          "hr": "Prvi mrak"
+        },
+        "date": "2026-02-14",
+        "pages": 6
+      },
+      {
+        "n": 8,
+        "title": {
+          "sr": "Grad bez senke",
+          "hr": "Grad bez sjene"
+        },
+        "date": "2026-02-21",
+        "pages": 6
+      },
+      {
+        "n": 9,
+        "title": {
+          "sr": "Mesec na krovu",
+          "hr": "Mjesec na krovu"
+        },
+        "date": "2026-02-28",
+        "pages": 6
+      },
+      {
+        "n": 10,
+        "title": {
+          "sr": "Tihi glas",
+          "hr": "Tihi glas"
+        },
+        "date": "2026-03-07",
+        "pages": 6
+      },
+      {
+        "n": 11,
+        "title": {
+          "sr": "Srebrna zakletva",
+          "hr": "Srebrna zakletva"
+        },
+        "date": "2026-03-14",
+        "pages": 6
+      },
+      {
+        "n": 12,
+        "title": {
+          "sr": "Poslednji čuvar",
+          "hr": "Posljednji čuvar"
+        },
+        "date": "2026-03-21",
+        "pages": 6
+      }
+    ]
+  }
+]

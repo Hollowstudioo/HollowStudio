@@ -1,0 +1,153 @@
+{
+  "discord": "",
+  "social": {
+    "youtube": "",
+    "discord": "",
+    "instagram": ""
+  },
+  "schedule": {
+    "title": {
+      "sr": "Novo izdanje stiže svake subote u 18:00.",
+      "hr": "Novo izdanje stiže svake subote u 18:00."
+    },
+    "note": {
+      "sr": "Poslednja tri izdanja ostaju skrivena do sledećeg ažuriranja na Discordu.",
+      "hr": "Posljednja tri izdanja ostaju skrivena do sljedećeg ažuriranja na Discordu."
+    }
+  },
+  "team": [
+    {
+      "name": "Ryth1m",
+      "role": "OWNER",
+      "roles": [
+        "Video editor · VA · Prevodilac (SR)"
+      ],
+      "lang": "SR",
+      "emblem": "c"
+    },
+    {
+      "name": "Raptor",
+      "role": "CO-OWNER",
+      "roles": [
+        "VA · Video editor · Prevodilac",
+        "· Artist (HR)"
+      ],
+      "lang": "HR",
+      "emblem": "s"
+    },
+    {
+      "name": "Ren",
+      "role": "OWNER",
+      "roles": [
+        "Prevodilac · Artist (SR)"
+      ],
+      "lang": "SR",
+      "emblem": "w"
+    },
+    {
+      "name": "Kasey",
+      "role": "CO-OWNER",
+      "roles": [
+        "VA · Prevodilac · Artist (HR)"
+      ],
+      "lang": "HR",
+      "emblem": "b"
+    }
+  ],
+  "news": [
+    {
+      "tag": "STUDIO",
+      "title": {
+        "sr": "Novi Hollow Studio",
+        "hr": "Novi Hollow Studio"
+      },
+      "text": {
+        "sr": "Novi izgled i meni: mange, sinhronizacije i titlovi na jednom mestu.",
+        "hr": "Novi izgled i izbornik: mange, sinkronizacije i titlovi na jednom mjestu."
+      },
+      "date": "20.12.2026",
+      "art": "star",
+      "go": [
+        "about"
+      ]
+    },
+    {
+      "tag": "MANGA",
+      "title": {
+        "sr": "Nova manga: Noćni meridijan",
+        "hr": "Nova manga: Noćni meridijan"
+      },
+      "text": {
+        "sr": "Kartograf crta mapu grada koji se svake noći pomera. Prva izdanja su online.",
+        "hr": "Kartograf crta mapu grada koji se svake noći pomiče. Prva izdanja su online."
+      },
+      "date": "18.12.2026",
+      "art": "globe",
+      "go": [
+        "detail",
+        {
+          "id": "meridijan"
+        }
+      ]
+    },
+    {
+      "tag": "SINH",
+      "title": {
+        "sr": "Šuplja kruna — Ep. 03",
+        "hr": "Šuplja kruna — Ep. 03"
+      },
+      "text": {
+        "sr": "Nova epizoda sada ima srpsku i hrvatsku sinhronizaciju.",
+        "hr": "Nova epizoda sada ima srpsku i hrvatsku sinkronizaciju."
+      },
+      "date": "15.12.2026",
+      "art": "cloud",
+      "go": [
+        "play",
+        {
+          "type": "s",
+          "id": "suplja",
+          "ep": 3
+        }
+      ]
+    },
+    {
+      "tag": "TITL",
+      "title": {
+        "sr": "Novi titlovi: Dvanaesta noć",
+        "hr": "Novi titlovi: Dvanaesta noć"
+      },
+      "text": {
+        "sr": "Prva epizoda je stigla sa SR i HR titlovima.",
+        "hr": "Prva epizoda je stigla sa SR i HR titlovima."
+      },
+      "date": "12.12.2026",
+      "art": "orbit",
+      "go": [
+        "play",
+        {
+          "type": "t",
+          "id": "dvanaesta",
+          "ep": 1
+        }
+      ]
+    },
+    {
+      "tag": "ZAJEDNICA",
+      "title": {
+        "sr": "Tražimo glasovne glumce!",
+        "hr": "Tražimo glasovne glumce!"
+      },
+      "text": {
+        "sr": "Discord je otvoren za prijave: glumci, prevodioci i montažeri.",
+        "hr": "Discord je otvoren za prijave: glumci, prevoditelji i monteri."
+      },
+      "date": "10.12.2026",
+      "art": "gear",
+      "go": [
+        "modal",
+        "apply"
+      ]
+    }
+  ]
+}
