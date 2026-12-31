@@ -1,5 +1,6 @@
 {
   "discord": "https://discord.gg/YAF4BJTBdM",
+  "aboutImages": [" ", " "],
   "social": {
     "youtube": "https://www.youtube.com/@hollowstudioo",
     "tiktok": "https://www.tiktok.com/@hollow.studio1",
@@ -24,6 +25,7 @@
       ],
       "lang": "SR",
       "emblem": "c"
+      "image": "covers/ryth1m.jpg"
     },
     {
       "name": "Raptor",
@@ -34,6 +36,7 @@
       ],
       "lang": "HR",
       "emblem": "s"
+      "image": "covers/raptor.jpg" 
     },
     {
       "name": "Ren",
@@ -43,6 +46,7 @@
       ],
       "lang": "SR",
       "emblem": "w"
+      "image": "covers/RenArt.png"
     },
     {
       "name": "Kasey",
@@ -52,6 +56,7 @@
       ],
       "lang": "HR",
       "emblem": "b"
+      "image": "covers/Kasey.png"
     }
   ],
   "news": [
