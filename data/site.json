@@ -24,8 +24,8 @@
         "Video editor · VA · Prevodilac (SR)"
       ],
       "lang": "SR",
-      "emblem": "c"
-      "image": "covers/ryth1m.jpg"
+      "emblem": "c",
+      "image": "covers/ryth1m.jpg",
     },
     {
       "name": "Raptor",
@@ -35,9 +35,9 @@
         "· Artist (HR)"
       ],
       "lang": "HR",
-      "emblem": "s"
-      "image": "covers/raptor.jpg" 
-    },
+      "emblem": "s",
+      "image": "covers/raptor.jpg",
+ },
     {
       "name": "Ren",
       "role": "OWNER",
@@ -45,8 +45,8 @@
         "Prevodilac · Artist (SR)"
       ],
       "lang": "SR",
-      "emblem": "w"
-      "image": "covers/RenArt.png"
+      "emblem": "w",
+      "image": "covers/RenArt.png",
     },
     {
       "name": "Kasey",
@@ -55,8 +55,8 @@
         "VA · Prevodilac · Artist (HR)"
       ],
       "lang": "HR",
-      "emblem": "b"
-      "image": "covers/Kasey.png"
+      "emblem": "b",
+      "image": "covers/Kasey.png",
     }
   ],
   "news": [
