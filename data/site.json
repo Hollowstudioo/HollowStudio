@@ -1,6 +1,5 @@
 {
   "discord": "https://discord.gg/YAF4BJTBdM",
-  "aboutImages": [" ", " "],
   "social": {
     "youtube": "https://www.youtube.com/@hollowstudioo",
     "tiktok": "https://www.tiktok.com/@hollow.studio1",
@@ -16,48 +15,39 @@
       "hr": "Nova isdanja obavljuju se istog dana kada je uređivanje završeno."
     }
   },
-  "team": [
+   "team": [
     {
       "name": "Ryth1m",
       "role": "OWNER",
-      "roles": [
-        "Video editor · VA · Prevodilac (SR)"
-      ],
+      "roles": ["Video editor · VA · Prevodilac (SR)"],
       "lang": "SR",
       "emblem": "c",
-      "image": "covers/ryth1m.jpg",
-},
+      "image": "covers/ryth1m.jpg"
+    },
     {
       "name": "Raptor",
       "role": "CO-OWNER",
-      "roles": [
-        "VA · Video editor · Prevodilac",
-        "· Artist (HR)"
-      ],
+      "roles": ["VA · Video editor · Prevodilac", "· Artist (HR)"],
       "lang": "HR",
       "emblem": "s",
-      "image": "covers/raptor.jpg",
- },
+      "image": "covers/raptor.jpg"
+    },
     {
       "name": "Ren",
       "role": "OWNER",
-      "roles": [
-        "Prevodilac · Artist (SR)"
-      ],
+      "roles": ["Prevodilac · Artist (SR)"],
       "lang": "SR",
       "emblem": "w",
-      "image": "covers/RenArt.png",
-},
+      "image": "covers/RenArt.png"
+    },
     {
       "name": "Kasey",
       "role": "CO-OWNER",
-      "roles": [
-        "VA · Prevodilac · Artist (HR)"
-      ],
+      "roles": ["VA · Prevodilac · Artist (HR)"],
       "lang": "HR",
       "emblem": "b",
-      "image": "covers/Kasey.png",
-}
+      "image": "covers/Kasey.png"
+    }
   ],
   "news": [
     {
